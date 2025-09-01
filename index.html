@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Accessible Blackpool Guide - Find Wheelchair Accessible Places
+    </title>
+    <meta
+      name="description"
+      content="Discover accessible restaurants, attractions, transport, and services in Blackpool. Fully accessible website for people with disabilities."
+    />
+    <meta
+      name="keywords"
+      content="accessible blackpool, wheelchair accessible, disabled access, accessible toilets, disabled parking, assistance dogs, blackpool attractions, blackpool restaurants"
+    />
+    <meta name="author" content="Accessible Blackpool Guide" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Accessible Blackpool Guide" />
+    <meta
+      property="og:description"
+      content="Find wheelchair accessible restaurants, attractions, and services in Blackpool"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://accessible-blackpool-guide.com" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Accessible Blackpool Guide" />
+    <meta
+      name="twitter:description"
+      content="Find wheelchair accessible places in Blackpool"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♿</text></svg>">
+
+    <!-- Leaflet.js for free OpenStreetMap -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Preload critical resources -->
+    <link rel="preload" href="styles.css" as="style" />
+    <link rel="preload" href="script.js" as="script" />
+  </head>
+  <body>
+    <!-- Skip to main content link for screen readers -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">
+            <i class="fas fa-universal-access" aria-hidden="true"></i>
+            <h1>Accessible Blackpool</h1>
+          </div>
+
+          <nav
+            class="navigation"
+            id="main-navigation"
+            role="navigation"
+            aria-label="Main navigation"
+          >
+            <ul>
+              <li>
+                <a href="#home" class="active" aria-current="page">Home</a>
+              </li>
+              <li><a href="#search">Search</a></li>
+              <li><a href="#map">Map</a></li>
+              <li><a href="#places">Places</a></li>
+              <li><a href="#transport">Transport</a></li>
+              <li><a href="#services">Services</a></li>
+            </ul>
+          </nav>
+
+          <button
+            class="mobile-menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="main-navigation"
+          >
+            <div class="hamburger">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+      <!-- Sidebar Ad Zone - Left (Desktop Only) -->
+      <div class="ad-zone ad-zone-sidebar ad-zone-sidebar-left" aria-label="Advertisement">
+        <div class="ad-placeholder">
+          <div class="ad-content">
+            <i class="fas fa-ad" aria-hidden="true"></i>
+            <span>Advertisement</span>
+            <small>160x600</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar Ad Zone - Right (Desktop Only) -->
+      <div class="ad-zone ad-zone-sidebar ad-zone-sidebar-right" aria-label="Advertisement">
+        <div class="ad-placeholder">
+          <div class="ad-content">
+            <i class="fas fa-ad" aria-hidden="true"></i>
+            <span>Advertisement</span>
+            <small>160x600</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Section -->
+      <section
+        id="home"
+        class="hero"
+        role="banner"
+        aria-labelledby="hero-heading"
+      >
+        <div class="container">
+          <div class="hero-content">
+            <h2 id="hero-heading">Welcome to Accessible Blackpool</h2>
+            <p class="hero-subtitle">
+              Your complete guide to accessible places, transport, and services
+              in Blackpool
+            </p>
+
+            <div class="hero-stats">
+              <div class="stat">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Accessible Places</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Wheelchair Friendly</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">Support Available</span>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#search" class="btn btn-primary">
+                <i class="fas fa-search" aria-hidden="true"></i>
+                Find Places
+              </a>
+              <a href="#map" class="btn btn-secondary">
+                <i class="fas fa-map-marked-alt" aria-hidden="true"></i>
+                View Map
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ad Zone 1: After Hero Section -->
+      <div class="ad-zone ad-zone-hero" aria-label="Advertisement">
+        <div class="ad-placeholder">
+          <div class="ad-content">
+            <i class="fas fa-ad" aria-hidden="true"></i>
+            <span>Advertisement Space</span>
+            <small>728x90 Banner Ad</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- User Guide Section -->
+      <section class="user-guide" aria-labelledby="guide-heading">
+        <div class="container">
+          <div class="user-guide-content">
+            <h3 id="guide-heading">How to Use This Guide</h3>
+            <p>Find accessible places in Blackpool that meet your needs with these simple steps:</p>
+            
+            <div class="guide-steps">
+              <div class="guide-step">
+                <h4><i class="fas fa-search" aria-hidden="true"></i> Search for Places</h4>
+                <p>Use the search bar to find restaurants, attractions, or services by name, location, or accessibility features.</p>
+              </div>
+              
+              <div class="guide-step">
+                <h4><i class="fas fa-filter" aria-hidden="true"></i> Filter by Category</h4>
+                <p>Click the category chips (Restaurants, Attractions, Events) to see specific types of places.</p>
+              </div>
+              
+              <div class="guide-step">
+                <h4><i class="fas fa-wheelchair" aria-hidden="true"></i> Apply Accessibility Filters</h4>
+                <p>Select accessibility features like wheelchair access, accessible toilets, or assistance dogs welcome to find places that meet your needs.</p>
+              </div>
+              
+              <div class="guide-step">
+                <h4><i class="fas fa-map-marked-alt" aria-hidden="true"></i> View on Map</h4>
+                <p>Click on map markers to see details about each place, including accessibility features and contact information.</p>
+              </div>
+              
+              <div class="guide-step">
+                <h4><i class="fas fa-th" aria-hidden="true"></i> Choose Your View</h4>
+                <p>Switch between grid and list views using the view toggle buttons to see places in your preferred format.</p>
+              </div>
+              
+              <div class="guide-step">
+                <h4><i class="fas fa-phone" aria-hidden="true"></i> Get in Touch</h4>
+                <p>Click on phone numbers to call places directly, or use the contact information provided to plan your visit.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Search Section -->
+      <section
+        id="search"
+        class="search-section"
+        aria-labelledby="search-heading"
+      >
+        <div class="container">
+          <div class="search-content">
+            <h3 id="search-heading">Find Accessible Places</h3>
+            <p class="search-description">
+              Search for restaurants, attractions, and services that meet your
+              accessibility needs
+            </p>
+
+            <!-- Search Bar -->
+            <div
+              class="search-bar-container"
+              role="search"
+              aria-labelledby="search-heading"
+            >
+              <div class="search-bar">
+                <label for="searchInput" class="sr-only"
+                  >Search restaurants, attractions, or services</label
+                >
+                <input
+                  type="text"
+                  placeholder="Search by name, location, or accessibility feature..."
+                  id="searchInput"
+                  aria-describedby="search-description"
+                />
+                <button type="button" class="search-btn" aria-label="Search">
+                  <i class="fas fa-search" aria-hidden="true"></i>
+                </button>
+              </div>
+
+              <!-- Quick Filters -->
+              <div class="quick-filters">
+                <h4>Quick Filters</h4>
+                <div class="filter-chips">
+                  <button class="filter-chip" data-filter="restaurant">
+                    <i class="fas fa-utensils" aria-hidden="true"></i>
+                    Restaurants
+                  </button>
+                  <button class="filter-chip" data-filter="attraction">
+                    <i class="fas fa-landmark" aria-hidden="true"></i>
+                    Attractions
+                  </button>
+                  <button class="filter-chip" data-filter="event">
+                    <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                    Events
+                  </button>
+                  <button class="filter-chip" data-filter="service">
+                    <i class="fas fa-cog" aria-hidden="true"></i>
+                    Services
+                  </button>
+                </div>
+              </div>
+
+              <!-- Accessibility Filters -->
+              <div class="accessibility-filters">
+                <h4>Filter by Accessibility Features</h4>
+                <div class="filter-grid">
+                  <button class="accessibility-filter" data-filter="wheelchair">
+                    <i class="fas fa-wheelchair" aria-hidden="true"></i>
+                    Wheelchair Access
+                  </button>
+                  <button class="accessibility-filter" data-filter="toilet">
+                    <i class="fas fa-restroom" aria-hidden="true"></i>
+                    Accessible Toilets
+                  </button>
+                  <button class="accessibility-filter" data-filter="parking">
+                    <i class="fas fa-parking" aria-hidden="true"></i>
+                    Disabled Parking
+                  </button>
+                  <button class="accessibility-filter" data-filter="assistance">
+                    <i class="fas fa-dog" aria-hidden="true"></i>
+                    Assistance Dogs
+                  </button>
+                  <button class="accessibility-filter" data-filter="lift">
+                    <i class="fas fa-elevator" aria-hidden="true"></i>
+                    Lift Access
+                  </button>
+                  <button class="accessibility-filter" data-filter="hearing">
+                    <i class="fas fa-deaf" aria-hidden="true"></i>
+                    Hearing Loop
+                  </button>
+                  <button class="accessibility-filter" data-filter="sensory">
+                    <i class="fas fa-brain" aria-hidden="true"></i>
+                    Sensory Friendly
+                  </button>
+                  <button class="accessibility-filter" data-filter="vegan">
+                    <i class="fas fa-leaf" aria-hidden="true"></i>
+                    Vegan Options
+                  </button>
+                </div>
+              </div>
+              
+              <div class="helpful-tips">
+                <h4><i class="fas fa-lightbulb" aria-hidden="true"></i> Search Tips</h4>
+                <p><strong>Quick Search:</strong> Type "wheelchair" to find all wheelchair accessible places, "vegan" for plant-based options, or "quiet" for sensory-friendly venues. You can also search by location like "promenade" or "town centre".</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Ad Zone 2: After Search Section -->
+        <div class="ad-zone ad-zone-search" aria-label="Advertisement">
+          <div class="ad-placeholder">
+            <div class="ad-content">
+              <i class="fas fa-ad" aria-hidden="true"></i>
+              <span>Advertisement Space</span>
+              <small>728x90 Banner Ad</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map Section -->
+        <section id="map" class="map-section" aria-labelledby="map-heading">
+          <div class="container">
+            <div class="map-header">
+              <h3 id="map-heading">Interactive Map</h3>
+              <p>Explore accessible places across Blackpool with precise location sharing</p>
+              <button onclick="debugMapStatus()" class="btn btn-secondary" style="margin-top: 10px;">
+                <i class="fas fa-bug" aria-hidden="true"></i>
+                Debug Map Status
+              </button>
+              <button onclick="forceUpdateMarkers()" class="btn btn-primary" style="margin-top: 10px; margin-left: 10px;">
+                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                Force Update Markers
+              </button>
+              <button onclick="createTestMarker()" class="btn btn-secondary" style="margin-top: 10px; margin-left: 10px;">
+                <i class="fas fa-plus" aria-hidden="true"></i>
+                Create Test Marker
+              </button>
+            </div>
+            <div class="map-container">
+              <div
+                id="map"
+                class="map"
+                role="application"
+                aria-label="Interactive Google Map of accessible places in Blackpool"
+              ></div>
+              <div class="map-controls">
+                <div class="map-search">
+                  <input 
+                    type="text" 
+                    id="mapSearchInput" 
+                    placeholder="Search for places or enter What3Words..."
+                    aria-label="Search map for places or enter What3Words"
+                  />
+                  <button id="mapSearchBtn" aria-label="Search map">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <div class="map-legend">
+                  <h4>Map Legend</h4>
+                  <div class="legend-items">
+                    <div class="legend-item">
+                      <div class="legend-marker" style="background-color: #FF6B35;"></div>
+                      <i class="fas fa-utensils" aria-hidden="true"></i>
+                      <span>Restaurants & Cafes</span>
+                    </div>
+                    <div class="legend-item">
+                      <div class="legend-marker" style="background-color: #00539C;"></div>
+                      <i class="fas fa-landmark" aria-hidden="true"></i>
+                      <span>Attractions</span>
+                    </div>
+                    <div class="legend-item">
+                      <div class="legend-marker" style="background-color: #2E7D32;"></div>
+                      <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                      <span>Events</span>
+                    </div>
+                    <div class="legend-item">
+                      <div class="legend-marker" style="background-color: #D32F2F;"></div>
+                      <i class="fas fa-bus" aria-hidden="true"></i>
+                      <span>Transport</span>
+                    </div>
+                    <div class="legend-item">
+                      <div class="legend-marker" style="background-color: #F57C00;"></div>
+                      <i class="fas fa-cog" aria-hidden="true"></i>
+                      <span>Services</span>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="map-tips">
+                  <h4><i class="fas fa-lightbulb" aria-hidden="true"></i> Map Tips</h4>
+                  <ul>
+                    <li><strong>Zoom:</strong> Use mouse wheel, pinch gestures, or the + / - buttons</li>
+                    <li><strong>Pan:</strong> Click and drag to move around the map</li>
+                    <li><strong>Markers:</strong> Click any marker to see place details</li>
+                    <li><strong>Fit All:</strong> Use the crosshairs button to see all places</li>
+                    <li><strong>Reset:</strong> Use the home button to return to Blackpool center</li>
+                    <li><strong>Keyboard:</strong> Press + / - to zoom, '0' to reset, 'f' to fit all markers</li>
+                  </ul>
+                </div>
+                <div class="what3words-info">
+                  <h4><i class="fas fa-map-pin" aria-hidden="true"></i> What3Words</h4>
+                  <p>Use What3Words for precise location sharing. Each 3m x 3m square has a unique three-word address.</p>
+                  <div class="w3w-example">
+                    <strong>Example:</strong> <span id="w3wExample">///example.words.here</span>
+                    <button id="copyW3wBtn" aria-label="Copy What3Words address">
+                      <i class="fas fa-copy" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      <!-- Places Section -->
+      <section
+        id="places"
+        class="places-section"
+        aria-labelledby="places-heading"
+      >
+        <div class="container">
+          <div class="places-header">
+            <h3 id="places-heading">Places in Blackpool</h3>
+            <div class="places-controls">
+              <div class="results-count" id="resultsCount">
+                Showing <span id="resultsNumber">0</span> places
+              </div>
+              <div class="view-toggle">
+                <button
+                  class="view-btn active"
+                  data-view="grid"
+                  aria-label="Grid view"
+                >
+                  <i class="fas fa-th" aria-hidden="true"></i>
+                </button>
+                <button
+                  class="view-btn"
+                  data-view="list"
+                  aria-label="List view"
+                >
+                  <i class="fas fa-list" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Inline Ad Zone -->
+          <div class="ad-zone ad-zone-inline" aria-label="Advertisement">
+            <div class="ad-placeholder">
+              <div class="ad-content">
+                <i class="fas fa-ad" aria-hidden="true"></i>
+                <span>Advertisement Space</span>
+                <small>300x250 Inline Ad</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="listings-container">
+            <div
+              class="listings-grid"
+              id="listingsGrid"
+              role="region"
+              aria-label="Places listings"
+              aria-live="polite"
+            >
+              <!-- Listings will be populated by JavaScript -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+        <!-- Ad Zone 3: After Places Section -->
+        <div class="ad-zone ad-zone-places" aria-label="Advertisement">
+          <div class="ad-placeholder">
+            <div class="ad-content">
+              <i class="fas fa-ad" aria-hidden="true"></i>
+              <span>Advertisement Space</span>
+              <small>728x90 Banner Ad</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Transport Section -->
+      <section
+        id="transport"
+        class="transport-section"
+        aria-labelledby="transport-heading"
+      >
+        <div class="container">
+          <div class="transport-header">
+            <h3 id="transport-heading">Getting Around Blackpool</h3>
+            <p>Accessible transport options for your visit</p>
+          </div>
+
+          <div class="transport-grid">
+            <div class="transport-card">
+              <div class="transport-icon">
+                <i class="fas fa-tram" aria-hidden="true"></i>
+              </div>
+              <h4>Blackpool Trams</h4>
+              <div class="transport-details">
+                <h5>Modern Trams</h5>
+                <ul>
+                  <li>Wheelchair accessible</li>
+                  <li>Low floor design</li>
+                  <li>Priority wheelchair space</li>
+                </ul>
+                <h5>Heritage Trams</h5>
+                <ul>
+                  <li>Western Train tram has wheelchair lift</li>
+                  <li>Conductors assist with boarding</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="transport-card">
+              <div class="transport-icon">
+                <i class="fas fa-bus" aria-hidden="true"></i>
+              </div>
+              <h4>Local Buses</h4>
+              <div class="transport-details">
+                <ul>
+                  <li>Low floor buses</li>
+                  <li>Wheelchair accessible</li>
+                  <li>Priority seating available</li>
+                  <li>Audio announcements</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="transport-card">
+              <div class="transport-icon">
+                <i class="fas fa-car" aria-hidden="true"></i>
+              </div>
+              <h4>Accessible Parking</h4>
+              <div class="transport-details">
+                <ul>
+                  <li>Blue Badge parking spaces</li>
+                  <li>Designated accessible bays</li>
+                  <li>Close to main attractions</li>
+                  <li>Free parking for Blue Badge holders</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section
+        id="services"
+        class="services-section"
+        aria-labelledby="services-heading"
+      >
+        <div class="container">
+          <div class="services-header">
+            <h3 id="services-heading">Accessibility Services</h3>
+            <p>Support and services to make your visit easier</p>
+          </div>
+
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-wheelchair" aria-hidden="true"></i>
+              </div>
+              <h4>Wheelchair & Scooter Hire</h4>
+              <ul>
+                <li>Millercare Blackpool</li>
+                <li>Access Disability</li>
+                <li>Blackpool Wheelchair Store</li>
+                <li>British Red Cross</li>
+                <li>Mobility Scooters Blackpool</li>
+              </ul>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-info-circle" aria-hidden="true"></i>
+              </div>
+              <h4>Tourist Information</h4>
+              <p><strong>VisitBlackpool TIC</strong></p>
+              <ul>
+                <li>DDA compliant</li>
+                <li>Lift access</li>
+                <li>Disabled toilets</li>
+                <li>Accessible information</li>
+              </ul>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-phone" aria-hidden="true"></i>
+              </div>
+              <h4>Emergency Contacts</h4>
+              <ul>
+                <li>Emergency: 999</li>
+                <li>Non-emergency: 101</li>
+                <li>Blackpool Council: 01253 477477</li>
+                <li>Tourist Info: 01253 478478</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="about-content">
+            <h3 id="about-heading">About Accessible Blackpool</h3>
+            <p>
+              We're committed to making Blackpool accessible for everyone. Our
+              platform helps you find restaurants, attractions, transport, and
+              services that cater to various accessibility needs.
+            </p>
+
+            <div class="accessibility-features">
+              <h4>Accessibility Features We Track</h4>
+              <div class="features-grid">
+                <div class="feature-item">
+                  <i class="fas fa-wheelchair" aria-hidden="true"></i>
+                  <span>Wheelchair access</span>
+                </div>
+                <div class="feature-item">
+                  <i class="fas fa-restroom" aria-hidden="true"></i>
+                  <span>Accessible toilets</span>
+                </div>
+                <div class="feature-item">
+                  <i class="fas fa-parking" aria-hidden="true"></i>
+                  <span>Disabled parking</span>
+                </div>
+                <div class="feature-item">
+                  <i class="fas fa-dog" aria-hidden="true"></i>
+                  <span>Assistance dogs welcome</span>
+                </div>
+                <div class="feature-item">
+                  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+                  <span>Lift access</span>
+                </div>
+                <div class="feature-item">
+                  <i class="fas fa-elevator" aria-hidden="true"></i>
+                  <span>Step-free access</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#search">Search</a></li>
+              <li><a href="#map">Map</a></li>
+              <li><a href="#transport">Transport</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Accessibility Statement</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>About</h4>
+            <p>Your trusted guide to accessible places in Blackpool. We help visitors with disabilities find welcoming and accessible venues.</p>
+          </div>
+        </div>
+        
+        <div class="footer-bottom">
+          <p>&copy; 2024 Accessible Blackpool Guide. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Footer Ad Zone -->
+    <div class="ad-zone ad-zone-footer" aria-label="Advertisement">
+      <div class="ad-placeholder">
+        <div class="ad-content">
+          <i class="fas fa-ad" aria-hidden="true"></i>
+          <span>Advertisement Space</span>
+          <small>728x90 Banner Ad</small>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

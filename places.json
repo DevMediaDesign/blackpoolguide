@@ -1,0 +1,105 @@
+{
+    "destination": "Blackpool",
+    "accessibility_guide": {
+      "restaurants": [
+        {
+          "name": "Beach House Bar and Bistro",
+          "features": ["wheelchair access", "disabled toilets", "spacious layout"],
+          "location": "Promenade, Blackpool"
+        },
+        {
+          "name": "Revolution Blackpool",
+          "features": ["step-free access", "accessible toilets", "sea views"],
+          "location": "Market Street, Blackpool"
+        },
+        {
+          "name": "The Albert and The Lion",
+          "features": ["wheelchair friendly", "large dining area", "accessible facilities"],
+          "location": "Promenade, Blackpool"
+        },
+        {
+          "name": "Yates Blackpool Market Street",
+          "features": ["disabled access", "accessible toilets", "party atmosphere"],
+          "location": "Market Street, Blackpool"
+        }
+      ],
+      "attractions": [
+        {
+          "name": "Blackpool Pleasure Beach",
+          "features": ["accessible toilets", "blue badge parking", "wheelchair loan service", "step-free access"],
+          "location": "Ocean Boulevard, Blackpool"
+        },
+        {
+          "name": "Blackpool Tower",
+          "features": ["wheelchair access", "Changing Places toilet", "lift to all floors", "assistance dogs welcome"],
+          "location": "Promenade, Blackpool"
+        },
+        {
+          "name": "Sandcastle Waterpark",
+          "features": ["Gold Wet Room", "H-track hoist", "trained staff", "accessible changing rooms"],
+          "location": "South Promenade, Blackpool"
+        },
+        {
+          "name": "Madame Tussauds Blackpool",
+          "features": ["step-free access", "designated lift", "courtesy wheelchairs"],
+          "location": "Promenade, Blackpool"
+        },
+        {
+          "name": "Blackpool Zoo",
+          "features": ["level access", "disabled toilets", "wheelchair hire", "accessible restaurant"],
+          "location": "East Park Drive, Blackpool"
+        },
+        {
+          "name": "Stanley Park",
+          "features": ["asphalt paths", "accessible toilets", "disabled parking", "assistance dogs welcome"],
+          "location": "West Park Drive, Blackpool"
+        },
+        {
+          "name": "Comedy Carpet",
+          "features": ["ramped access", "seating", "step-free viewing"],
+          "location": "Promenade, Blackpool"
+        },
+        {
+          "name": "Winter Gardens",
+          "features": ["accessible entrances", "disabled toilets", "step-free access to venues"],
+          "location": "Church Street, Blackpool"
+        }
+      ],
+      "transport": {
+        "trams": {
+          "modern_trams": ["wheelchair accessible", "low floor", "priority wheelchair space"],
+          "heritage_trams": ["Western Train tram has wheelchair lift", "conductors assist boarding"]
+        },
+        "buses": {
+          "features": ["low floor", "wheelchair accessible", "priority seating"]
+        }
+      },
+      "services": {
+        "wheelchair_and_scooter_hire": [
+          "Millercare Blackpool",
+          "Access Disability",
+          "Blackpool Wheelchair Store",
+          "British Red Cross",
+          "Mobility Scooters Blackpool"
+        ],
+        "tourist_information": {
+          "location": "VisitBlackpool TIC",
+          "features": ["DDA compliant", "lift access", "disabled toilets"]
+        }
+      },
+      "events": [
+        {
+          "name": "Blackpool Illuminations Switch-On",
+          "features": ["dedicated accessible viewing area", "priority access for disabled visitors"]
+        },
+        {
+          "name": "Blackpool Air Show",
+          "features": ["accessible vantage points", "step-free promenade access"]
+        },
+        {
+          "name": "World Fireworks Championship",
+          "features": ["accessible viewing zones", "disabled parking nearby"]
+        }
+      ]
+    }
+  }

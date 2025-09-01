@@ -1,0 +1,71 @@
+{
+    "additional_cafes_blackpool": [
+      {
+        "name": "Last Light Coffee",
+        "location": "Blackpool Town Centre",
+        "features": [
+          "Wheelchair accessible entrance",
+          "Vegan bagels and baked goods",
+          "Oat milk and plant-based drinks",
+          "Small, cozy interior with friendly staff",
+          "Quiet atmosphere with seating for reading"
+        ],
+        "notes": "Previously known as Upside Down. Highly rated for vegan options and ambiance.",
+        "source": "HappyCow"
+      },
+      {
+        "name": "Cafe Meow",
+        "location": "Blackpool",
+        "features": [
+          "Disabled access confirmed via Euan's Guide",
+          "Cat-themed interior",
+          "Vegan snacks and drinks available",
+          "Inclusive and welcoming environment"
+        ],
+        "source": "Euan's Guide"
+      },
+      {
+        "name": "Compass Cafe Bar",
+        "location": "Blackpool",
+        "features": [
+          "Step-free access",
+          "Vegan and vegetarian menu options",
+          "Award-winning beers and gins",
+          "Relaxed dining atmosphere"
+        ],
+        "source": "TripAdvisor"
+      },
+      {
+        "name": "Cosy Jazz Café",
+        "location": "Just off the Promenade",
+        "features": [
+          "Chilled-out vibe",
+          "Vegan-friendly menu",
+          "Wheelchair accessible",
+          "Live music events"
+        ],
+        "source": "TripAdvisor"
+      },
+      {
+        "name": "Woodhedz",
+        "location": "Blackpool",
+        "features": [
+          "Rustic interior",
+          "Vegan options available",
+          "Accessible entrance",
+          "Friendly staff"
+        ],
+        "source": "TripAdvisor"
+      },
+      {
+        "name": "Palma Cafe",
+        "location": "Blackpool",
+        "features": [
+          "Step-free access",
+          "Simple vegan-friendly snacks",
+          "Family-friendly atmosphere"
+        ],
+        "source": "TripAdvisor"
+      }
+    ]
+  }

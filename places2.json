@@ -1,0 +1,302 @@
+{
+    "destination": "Blackpool",
+    "last_updated": "2025-09-01",
+    "accessibility_guide": {
+      "attractions": [
+        {
+          "name": "Blackpool Pleasure Beach",
+          "location": "Ocean Boulevard, Blackpool",
+          "features": [
+            "EasyPass virtual queuing system",
+            "Essential Companion tickets",
+            "Nimbus ID or Access Card required",
+            "Adult changing facilities with hoist",
+            "Wheelchair hire",
+            "Assistance animals welcome",
+            "Sensory garden",
+            "Mini Access Guide available",
+            "Dedicated Access Team"
+          ],
+          "contact": {
+            "email": "access@pleasurebeachblackpool.com",
+            "phone": "0333 003 2212"
+          },
+          "resources": [
+            {
+              "title": "Mini Access Guide",
+              "link": "https://www.blackpoolpleasurebeach.com/accessibility/"
+            }
+          ]
+        },
+        {
+          "name": "Blackpool Tower",
+          "location": "Promenade, Blackpool",
+          "features": [
+            "Lift to all floors",
+            "Changing Places toilet",
+            "Assistance dogs welcome"
+          ]
+        },
+        {
+          "name": "Sandcastle Waterpark",
+          "location": "South Promenade, Blackpool",
+          "features": [
+            "Gold Wet Room",
+            "H-track hoist",
+            "Dedicated Inclusion Manager",
+            "Accessible changing rooms"
+          ]
+        },
+        {
+          "name": "Madame Tussauds Blackpool",
+          "location": "Promenade, Blackpool",
+          "features": [
+            "Step-free access",
+            "Designated lift",
+            "Courtesy wheelchairs"
+          ]
+        },
+        {
+          "name": "SEA LIFE Blackpool",
+          "location": "Promenade, Blackpool",
+          "features": [
+            "Level access",
+            "Disabled toilets",
+            "Hearing loop",
+            "Sensory-friendly zones"
+          ]
+        },
+        {
+          "name": "Blackpool Zoo",
+          "location": "East Park Drive, Blackpool",
+          "features": [
+            "Level access",
+            "Wheelchair hire",
+            "Accessible restaurant"
+          ]
+        },
+        {
+          "name": "Stanley Park",
+          "location": "West Park Drive, Blackpool",
+          "features": [
+            "Asphalt paths",
+            "Disabled parking",
+            "Accessible café"
+          ]
+        },
+        {
+          "name": "Comedy Carpet",
+          "location": "Promenade, Blackpool",
+          "features": [
+            "Ramped access",
+            "Seating",
+            "Step-free viewing"
+          ]
+        },
+        {
+          "name": "Winter Gardens",
+          "location": "Church Street, Blackpool",
+          "features": [
+            "Accessible entrances",
+            "Disabled toilets",
+            "Step-free venue access"
+          ]
+        },
+        {
+          "name": "Farmer Parr’s Animal World",
+          "location": "Rossall Lane, Fleetwood",
+          "features": [
+            "Ramps",
+            "Disabled toilets",
+            "Assistance dogs welcome"
+          ]
+        },
+        {
+          "name": "Louis Tussaud’s Waxworks",
+          "location": "Promenade, Blackpool",
+          "features": [
+            "Ramps",
+            "Disabled toilets",
+            "Hearing loops"
+          ]
+        },
+        {
+          "name": "The Gruffalo & Friends Clubhouse",
+          "location": "Promenade, Blackpool",
+          "features": [
+            "Step-free play zones",
+            "Toddler area",
+            "Sensory-friendly"
+          ]
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Beach House Bar & Bistro",
+          "location": "Promenade, Blackpool",
+          "features": [
+            "Wheelchair access",
+            "Disabled toilets",
+            "Sea views"
+          ]
+        },
+        {
+          "name": "Revolution Blackpool",
+          "location": "Market Street, Blackpool",
+          "features": [
+            "Step-free access",
+            "Accessible toilets"
+          ]
+        },
+        {
+          "name": "The Albert and The Lion",
+          "location": "Promenade, Blackpool",
+          "features": [
+            "Spacious layout",
+            "Accessible facilities"
+          ]
+        },
+        {
+          "name": "Yates Market Street",
+          "location": "Market Street, Blackpool",
+          "features": [
+            "Disabled access",
+            "Accessible toilets"
+          ]
+        },
+        {
+          "name": "Viva Blackpool",
+          "location": "Church Street, Blackpool",
+          "features": [
+            "Lift access",
+            "Disabled washroom",
+            "Carer ticket discounts"
+          ]
+        },
+        {
+          "name": "Bella Italia",
+          "location": "Church Street, Blackpool",
+          "features": [
+            "Step-free entrance",
+            "Accessible toilets"
+          ]
+        },
+        {
+          "name": "Harry Ramsden’s",
+          "location": "Promenade, Blackpool",
+          "features": [
+            "Ramp access",
+            "Wide aisles",
+            "Disabled toilets"
+          ]
+        },
+        {
+          "name": "Las Iguanas",
+          "location": "Tower Festival Headland, Blackpool",
+          "features": [
+            "Accessible entrance",
+            "Inclusive menu options"
+          ]
+        }
+      ],
+      "transport": {
+        "trams": {
+          "modern": [
+            "Wheelchair accessible",
+            "Low floor",
+            "Priority wheelchair space"
+          ],
+          "heritage": [
+            "Western Train tram has wheelchair lift",
+            "Conductors assist boarding"
+          ]
+        },
+        "buses": [
+          "Low floor",
+          "Wheelchair accessible",
+          "Priority seating"
+        ],
+        "car_parks": [
+          "Council-run car parks offer up to 3 hours free for Blue Badge holders"
+        ]
+      },
+      "mobility_services": {
+        "wheelchair_and_scooter_hire": [
+          "Millercare Blackpool",
+          "Access Disability",
+          "Blackpool Wheelchair Store",
+          "British Red Cross",
+          "Mobility Scooters Blackpool"
+        ]
+      },
+      "events_september_2025": [
+        {
+          "name": "Blackpool Illuminations Switch-On",
+          "date": "2025-09-06",
+          "features": [
+            "Dedicated viewing area for disabled guests"
+          ]
+        },
+        {
+          "name": "World Fireworks Championship",
+          "date": "2025-09-13, 20, 27",
+          "features": [
+            "Step-free promenade access",
+            "Accessible vantage points"
+          ]
+        },
+        {
+          "name": "Blackpool Air Show",
+          "date": "2025-09-07",
+          "features": [
+            "Wheelchair-friendly viewing zones"
+          ]
+        },
+        {
+          "name": "Heritage Open Day Tours",
+          "date": "2025-09-18 to 2025-09-20",
+          "features": [
+            "Lift access",
+            "Accessible restrooms"
+          ]
+        },
+        {
+          "name": "Harry Hill: New Bits & Greatest Hits",
+          "date": "2025-09-20",
+          "features": [
+            "Accessible seating at Grand Theatre"
+          ]
+        },
+        {
+          "name": "Trinity Hospice Fundraising Ball",
+          "date": "2025-09-27",
+          "features": [
+            "Ballroom with step-free access"
+          ]
+        },
+        {
+          "name": "ABBA Day Party",
+          "date": "2025-09-20",
+          "features": [
+            "Accessible venue at Trilogy Nightclub"
+          ]
+        }
+      ],
+      "accommodation": {
+        "limitless_travel": {
+          "features": [
+            "Fully wheelchair accessible",
+            "Lifts",
+            "Wet rooms",
+            "Proximity to attractions"
+          ]
+        },
+        "disabled_holidays": {
+          "features": [
+            "Mobility equipment hire",
+            "Verified accessible stays"
+          ]
+        }
+      }
+    }
+  }

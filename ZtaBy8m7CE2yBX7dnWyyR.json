@@ -1,0 +1,110 @@
+{
+    "layout": {
+        "header": {
+            "logo": "blackpool_dining_logo.png",
+            "title": "Accessible Dining in Blackpool",
+            "navigation": [
+                "Home",
+                "About",
+                "Listings",
+                "Map",
+                "Contact"
+            ]
+        },
+        "intro": {
+            "headline": "Find Accessible Places to Eat in Blackpool",
+            "subtext": "Step-free access, dietary options, and more."
+        },
+        "search_bar": {
+            "placeholder": "Search restaurants, cafes, or cuisines...",
+            "filters": [
+                "Step-Free Access",
+                "Accessible Toilets",
+                "Vegan",
+                "Vegetarian",
+                "Gluten-Free"
+            ]
+        },
+        "map_section": {
+            "enabled": true,
+            "map_type": "interactive",
+            "default_location": "Blackpool",
+            "zoom_level": 13
+        },
+        "listings_section": {
+            "title": "Dining Listings",
+            "sample_listings": [
+                {
+                    "name": "Seaside Bistro",
+                    "address": "123 Promenade, Blackpool",
+                    "accessibility": {
+                        "step_free": true,
+                        "accessible_toilets": true
+                    },
+                    "dietary_options": [
+                        "Vegan",
+                        "Gluten-Free"
+                    ],
+                    "contact": "01253 123456",
+                    "image": "seaside_bistro.jpg"
+                },
+                {
+                    "name": "Tower Caf\u00e9",
+                    "address": "456 Tower Street, Blackpool",
+                    "accessibility": {
+                        "step_free": false,
+                        "accessible_toilets": false
+                    },
+                    "dietary_options": [
+                        "Vegetarian"
+                    ],
+                    "contact": "01253 654321",
+                    "image": "tower_cafe.jpg"
+                }
+            ]
+        },
+        "footer": {
+            "links": [
+                "Privacy Policy",
+                "Terms of Service",
+                "Accessibility Statement"
+            ],
+            "social_media": [
+                "Facebook",
+                "Twitter",
+                "Instagram"
+            ]
+        }
+    },
+    "accessibility_features": {
+        "icons": {
+            "step_free": "icon_step_free.png",
+            "accessible_toilets": "icon_accessible_toilets.png",
+            "vegan": "icon_vegan.png",
+            "vegetarian": "icon_vegetarian.png",
+            "gluten_free": "icon_gluten_free.png"
+        },
+        "labels": {
+            "step_free": "Step-Free Access",
+            "accessible_toilets": "Accessible Toilets",
+            "vegan": "Vegan Options",
+            "vegetarian": "Vegetarian Options",
+            "gluten_free": "Gluten-Free Options"
+        }
+    },
+    "metadata": {
+        "title": "Accessible Dining Guide for Blackpool",
+        "description": "Discover restaurants and cafes in Blackpool with step-free access, accessible toilets, and dietary accommodations.",
+        "image": "social_share_image.jpg"
+    },
+    "responsive_design": {
+        "mobile_first": true,
+        "breakpoints": {
+            "small": "480px",
+            "medium": "768px",
+            "large": "1024px"
+        },
+        "touch_friendly": true,
+        "font_scaling": true
+    }
+}
